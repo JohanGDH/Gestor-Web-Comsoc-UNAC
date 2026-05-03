@@ -8,7 +8,7 @@ const app: Application = express();
 // Middlewares globales
 app.use(cors()); // Permite peticiones de tu futuro frontend
 app.use(express.json()); // Transforma los bodies en JSON crudo a objetos JS usables
-app.use("/api", apiRoutes);
+app.use('/api', apiRoutes);
 
 // Ruta de comprobación de salud (Health Check)
 app.get("/api/health", (req, res) => {
@@ -20,4 +20,3 @@ app.get("/api/health", (req, res) => {
 
 // Exportamos la app pura, sin el listener, para facilitar futuros tests
 export default app;
-
