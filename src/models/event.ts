@@ -17,7 +17,7 @@ const eventSchema = new Schema<IEvent>(
     materials: [{ name: String, url: String }],
   },
   {
-    timestamps: true, // Esto nos regala createdAt y updatedAt automáticamente
+    timestamps: true, 
   },
 );
 
