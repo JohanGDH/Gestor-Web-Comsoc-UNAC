@@ -20,10 +20,15 @@ export const create = async (req: Request, res: Response): Promise<void> => {
 
 
 export const getList = async (_req: Request, res: Response): Promise<void> => {
+  console.log("peticion la base de datos");
+
   try {
     const events = await eventService.getAllEvents();
+    console.log("respuesta de la base de datos", events);
     res.status(200).json({ data: events });
+    
   } catch (error: any) {
+    console.error("Error detallado:", error);
     res
       .status(500)
       .json({ message: "Falla interna en la recuperación de datos" });

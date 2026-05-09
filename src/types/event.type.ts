@@ -4,7 +4,7 @@ export interface IEvent {
   _id?: Types.ObjectId;
   title: string;
   description: string;
-  startDate: Date;
+  startDate: string;
   status: "DRAFT" | "LIVE" | "COMPLETED";
   organizer: Types.ObjectId; // Referencia al creador (User)
   assignedTeam: Types.ObjectId[]; // Personas asignadas

@@ -11,7 +11,7 @@ const router = Router();
 
 //localhost:3000/api/COMSOC/events/1
 
-// /api/events
+// /api/events/event1
   router.post("/", create);
 router.get("/", getList);
 

@@ -5,7 +5,7 @@ const eventSchema = new Schema<IEvent>(
   {
     title: { type: String, required: true, trim: true },
     description: { type: String, required: true },
-    startDate: { type: Date, required: true },
+    startDate: { type: String, required: true },
     status: {
       type: String,
       enum: ["DRAFT", "LIVE", "COMPLETED"],
