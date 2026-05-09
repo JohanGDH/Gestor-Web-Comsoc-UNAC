@@ -12,8 +12,8 @@ export const createEvent = async (eventData: Partial<IEvent>) => {
 export const getAllEvents = async () => {
   
   return await Event.find()
-    .populate("organizer", "name email role")
-    .populate("assignedTeam", "name")
+    // .populate("organizer", "name email role")
+    // .populate("assignedTeam", "name")
     .exec();
 };
 
